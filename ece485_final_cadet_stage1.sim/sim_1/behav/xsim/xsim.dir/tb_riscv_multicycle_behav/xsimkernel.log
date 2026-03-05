@@ -1,4 +1,4 @@
-Running: xsim.dir/tb_riscv_multicycle_behav/xsimk.exe -simmode gui -wdb tb_riscv_multicycle_behav.wdb -simrunnum 0 -socket 65152
+Running: xsim.dir/tb_riscv_multicycle_behav/xsimk.exe -simmode gui -wdb tb_riscv_multicycle_behav.wdb -simrunnum 0 -socket 60671
 Design successfully loaded
-Design Loading Memory Usage: 28828 KB (Peak: 28828 KB)
-Design Loading CPU Usage: 1030 ms
+Design Loading Memory Usage: 28820 KB (Peak: 28820 KB)
+Design Loading CPU Usage: 968 ms
